@@ -10,7 +10,7 @@ Description will go here.
 - [PUT /burp/update/:id](#PUT-/burp/update/:id)
 - [DELETE /burp/remove/:id](#DELETE-/burp/remove/:id)
 
-## <a name="getburp"></a> GET /burp
+## <a name="get-burp"></a> GET /burp
 
 something
 
