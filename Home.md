@@ -4,7 +4,7 @@ Description will go here.
 
 ## Endpoints
 
-- [GET /burp]
+- (GET /burp)
 - [GET /burp/:id]
 - [POST /burp/create](#POST-/burp/create)
 - [PUT /burp/update/:id](#PUT-/burp/update/:id)
