@@ -5,7 +5,7 @@ Description will go here.
 ## Endpoints
 
 - [GET /burp](#burp)
-- [GET /burp/:id](#GET-burp/:id)
+- [GET /burp/:id](#burp-id)
 - [POST /burp/create](#POST-/burp/create)
 - [PUT /burp/update/:id](#PUT-/burp/update/:id)
 - [DELETE /burp/remove/:id](#DELETE-/burp/remove/:id)
@@ -14,7 +14,7 @@ Description will go here.
 
 something
 
-## GET /burp/:id
+## <a name="burp-id"></a>GET /burp/:id
 
 something
 
