@@ -17,6 +17,22 @@ something
 ## <a name="get-burp-id"></a>GET /burp/:id
 
 something
+something
+something
+something
+something
+something
+something
+something
+something
+something
+something
+something
+something
+something
+something
+something
+something
 
 ## POST /burp/create
 
