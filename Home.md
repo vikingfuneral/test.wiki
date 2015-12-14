@@ -4,8 +4,8 @@ Description will go here.
 
 ## Endpoints
 
-- [GET /burp](#burp)
-- [GET /burp/:id](#burp-id)
+- [GET /burp]
+- [GET /burp/:id]
 - [POST /burp/create](#POST-/burp/create)
 - [PUT /burp/update/:id](#PUT-/burp/update/:id)
 - [DELETE /burp/remove/:id](#DELETE-/burp/remove/:id)
