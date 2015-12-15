@@ -1,1 +1,1 @@
-[foo](/wiki/sub-test)
+[foo](vikingfuneral/test/wiki)
