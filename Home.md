@@ -1,1 +1,1 @@
-[foo](/sub-test)
+[foo](/wiki/sub-test)
